@@ -30,7 +30,7 @@ AAAI 2026 alignment track [arxiv](https://arxiv.org/abs/2512.05379)
 Taslim Mahbub, **Shi Feng**
 
 ### Coherence Maximization Improves Pluralistic Alignment
-[arxiv](https://arxiv.org/abs/2606.03110)
+AAAI 2027 alignment track [arxiv](https://arxiv.org/abs/2606.03110)
 Taslim Mahbub, Yiding Pei, **Shi Feng**
 
 ### Unsupervised Elicitation of Language Models
